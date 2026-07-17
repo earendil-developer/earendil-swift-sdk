@@ -7,7 +7,7 @@
 //  only begins for swipes along the drawer's own axis.
 //
 
-#if canImport(UIKit)
+#if canImport(UIKit) && !os(watchOS)
 import SwiftUI
 import UIKit
 

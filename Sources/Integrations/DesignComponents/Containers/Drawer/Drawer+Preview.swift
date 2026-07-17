@@ -3,7 +3,7 @@
 //  DesignComponents
 //
 
-#if canImport(UIKit) && DEBUG
+#if canImport(UIKit) && !os(watchOS) && DEBUG
 import SwiftUI
 import DesignFoundation
 

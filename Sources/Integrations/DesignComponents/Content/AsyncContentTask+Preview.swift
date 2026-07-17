@@ -3,7 +3,7 @@
 //  DesignComponents
 //
 
-#if DEBUG
+#if DEBUG && !os(watchOS)
 import SwiftUI
 
 private struct AsyncContentTaskPreview: View {
