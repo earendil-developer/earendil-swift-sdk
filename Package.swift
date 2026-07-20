@@ -40,6 +40,7 @@ let package = Package(
         // MARK: Kernel
 
         .library(name: "ConcurrencyKernel",    targets: ["ConcurrencyKernel"]),
+        .library(name: "DomainKernel",         targets: ["DomainKernel"]),
         .library(name: "LoggingKernel",        targets: ["LoggingKernel"]),
 
         // MARK: Foundations
@@ -80,6 +81,10 @@ let package = Package(
         .target(
             name: "ConcurrencyKernel",
             path: "Sources/Kernel/ConcurrencyKernel"
+        ),
+        .target(
+            name: "DomainKernel",
+            path: "Sources/Kernel/DomainKernel"
         ),
         .target(
             name: "LoggingKernel",
@@ -210,6 +215,11 @@ let package = Package(
 
         // MARK: Kernel — tests
 
+        .testTarget(
+            name: "DomainKernelTests",
+            dependencies: ["DomainKernel"],
+            path: "Tests/Kernel/DomainKernelTests"
+        ),
         .testTarget(
             name: "ConcurrencyKernelTests",
             dependencies: ["ConcurrencyKernel"],
